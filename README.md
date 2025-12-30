@@ -79,15 +79,20 @@ Offline Processing-Ensures TTS works without internet connection
 **Applications**
 
 Voice Assistants – Such as Alexa, Siri, Google Assistant.
+
 Educational Tools – Reading lessons aloud for students.
+
 Accessibility – Helps visually impaired users by reading text aloud.
+
 Interactive Applications – Games, quizzes, or automated announcements.
+
 Personal Projects – Generating speech for greetings or messages.
 
 **Step-by-Step Code Explanation**
 
 import pyttsx3
 import time
+
 Step 1: Import the necessary Python libraries.
 pyttsx3 for text-to-speech.
 time for optional delays between sentences.
