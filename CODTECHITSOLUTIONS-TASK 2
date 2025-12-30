@@ -1,0 +1,21 @@
+# SPEECH-RECOGNITION-SYSTEM
+import pyttsx3
+import time
+
+# Initialize text-to-speech engine
+engine = pyttsx3.init()
+
+# Longer message
+text = (
+    "Hi, I am Kiruthika. How are you? "
+    "I hope you are having a great day. "
+    "I like to play badminton in my free time. "
+    "Learning Python is fun and interesting. "
+    "Hello again, this is Kiruthika speaking."
+)
+
+# Speak the text
+engine.say(text)
+engine.runAndWait()
+
+print("Audio played successfully!")
