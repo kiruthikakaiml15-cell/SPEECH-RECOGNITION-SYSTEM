@@ -67,9 +67,13 @@ print("Audio played successfully!")
 **Techniques & Tools Used**
 
 Text-to-Speech (TTS)-Converts written text into audible speech
+
 Python 3.x-Programming language used for implementation
+
 pyttsx3 Library-Python library for offline TTS, supports multiple voices and speech rates
+
 time Library-Allows adding delays or pauses between sentences (optional)
+
 Offline Processing-Ensures TTS works without internet connection
 
 **Applications**
