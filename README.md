@@ -23,13 +23,17 @@ In this example, the program speaks a personal introduction and hobbies, making 
 The methodology followed in this project includes:
 1.Selecting a Text-to-Speech Library
 pyttsx3 is chosen because it works offline and supports multiple voices and speech rates.
+
 2.Writing the Text Message
 Create a variable containing the text to be spoken.
+
 3.Initializing the TTS Engine
 Use pyttsx3.init() to set up the engine.
+
 4.Generating Audio Output
 Use engine.say(text) to queue the text for speech.
 Use engine.runAndWait() to play the audio.
+
 5.Optional Enhancements
 Add pauses between sentences using time.sleep() if desired.
 Save the audio to a file for reuse.
@@ -40,8 +44,10 @@ The implementation steps in the program are:
 1.Import Libraries
 import pyttsx3
 import time
+
 2.Initialize TTS Engine
 engine = pyttsx3.init()
+
 3.Write the Text Message
 text = (
     "Hi, I am Kiruthika. How are you? "
@@ -50,13 +56,16 @@ text = (
     "Learning Python is fun and interesting. "
     "Hello again, this is Kiruthika speaking."
 )
+
 4.Speak the Text
 engine.say(text)
 engine.runAndWait()
+
 5.Print Confirmation
 print("Audio played successfully!")
 
 **Techniques & Tools Used**
+
 Text-to-Speech (TTS)-Converts written text into audible speech
 Python 3.x-Programming language used for implementation
 pyttsx3 Library-Python library for offline TTS, supports multiple voices and speech rates
@@ -79,6 +88,7 @@ Step 1: Import the necessary Python libraries.
 pyttsx3 for text-to-speech.
 time for optional delays between sentences.
 engine = pyttsx3.init()
+
 Step 2: Initialize the TTS engine. This sets up the speech engine for speaking text aloud.
 text = (
     "Hi, I am Kiruthika. How are you? "
@@ -87,14 +97,17 @@ text = (
     "Learning Python is fun and interesting. "
     "Hello again, this is Kiruthika speaking."
 )
+
 Step 3: Write the text message to be spoken.
 You can make it longer or add more sentences for longer audio.
 engine.say(text)
 engine.runAndWait()
+
 Step 4:
 engine.say(text) queues the text for speech.
 engine.runAndWait() plays the queued audio through your computer speakers.
 print("Audio played successfully!")
+
 Step 5: Confirmation message printed in the console to indicate the audio has been played.
 
 **Conclusion**
